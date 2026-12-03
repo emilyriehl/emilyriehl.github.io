@@ -19,7 +19,7 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 
 - A [Science Friday](https://www.sciencefriday.com) radio interview, [The Infinitely Surprising Career of a Mathematician](https://www.sciencefriday.com/segments/the-infinitely-surprising-career-of-a-mathematician/), with [Eugenia Cheng](http://eugeniacheng.com/) and [Rebecca Goldin](http://math.gmu.edu/~rgoldin/), with an accompanying [off-air interview](https://www.sciencefriday.com/articles/women-taking-math-next-dimension/).
 
-## Video 
+## Video
 
 - A video podcast on [Higher Category Theory, Homotopy &amp; AI in Math](https://youtu.be/4MQbd5wTlI8) hosted by [aboutlogic](https://www.youtube.com/@aboutlogic).
 
@@ -37,8 +37,11 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 
 - An interview on [Topology, Categories, and the Future of Mathematics](https://www.preposterousuniverse.com/podcast/2021/05/10/146-emily-riehl-on-topology-categories-and-the-future-of-mathematics/) on [Seal Carroll's Mindscape Podcast](https://www.preposterousuniverse.com/podcast/).
 
-
 ## Print
+
+- Some thoughts on [What is Lean? A guide to the software verifying AI maths breakthroughs](https://www.nature.com/articles/d41586-026-03876-5) in a new item published in Nature.
+
+- Some thoughts on [Inside the global effort to make sense of AI’s massive Riemann proof](https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof) in a new item published in Science.
 
 - A Expert Voices column [To defeat gerrymandering, we must go back to the drawing board](https://www.science.org/doi/10.1126/science.aeg4298) and related Q&amp;A for the Johns Hopkins University HUB on [The political calculus&mdash;and actual math&mdash;of gerrymandering](https://hub.jhu.edu/2026/05/07/emily-riehl-gerrymandering-supreme-court/).
 
@@ -67,7 +70,6 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 - An interview from the [Association for Women in Mathematics](https://awm-math.org/) November-December issue by [Beth Malmskog](https://malmskog.wordpress.com/about/): read the full version from the [Mathematics, Live!](https://emilyriehl.github.io/files/AWM-interview.pdf) column or a web excerpt, [Category Theory and Context: An Interview with Emily Riehl](https://blogs.ams.org/phdplus/2017/08/19/category-theory-and-context-an-interview-with-emily-riehl/).
 
 - An interview with the fabulous [Mike Hill](https://www.math.ucla.edu/~mikehill/), [On performing queerness and mathematics](https://blogs.ams.org/inclusionexclusion/2017/10/09/on-performing-queerness-and-mathematics-emily-riehl-interviews-mike-hill/), for the wonderful [inclusion/exclusion](https://blogs.ams.org/inclusionexclusion/) blog.
-
 
 {% include base_path %}
 
