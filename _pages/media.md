@@ -29,6 +29,8 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 
 ## Audio
 
+- A return visit to Science Friday on [An AI math shakeup](https://www.sciencefriday.com/segments/world-models-for-robots-ai-math/).
+
 - A wide ranging discussion on the [Invasive Thoughts](https://invasive-thoughts.com/) podcast with Nicholas Bellinson and Khafiz Kerimov on Metamathematics and Infinity Category Theory.
 
 - A discussion on Science Friday with [Daniel Litt](https://www.daniellitt.com/) entitled [Move over, vibe-coding. Vibe-proving is here for math](https://www.sciencefriday.com/segments/could-ai-make-mathematicians-obsolete/).
@@ -39,11 +41,19 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 
 ## Print
 
+
 - Some thoughts on [What is Lean? A guide to the software verifying AI maths breakthroughs](https://www.nature.com/articles/d41586-026-03876-5) in a new item published in Nature.
 
 - Some thoughts on [Inside the global effort to make sense of AI’s massive Riemann proof](https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof) in a new item published in Science.
 
-- A Expert Voices column [To defeat gerrymandering, we must go back to the drawing board](https://www.science.org/doi/10.1126/science.aeg4298) and related Q&amp;A for the Johns Hopkins University HUB on [The political calculus&mdash;and actual math&mdash;of gerrymandering](https://hub.jhu.edu/2026/05/07/emily-riehl-gerrymandering-supreme-court/).
+- An Expert Voices column [AI has solved many math problems, but it has not solved math](https://doi.org/10.1126/science.ael8339).
+
+- An Expert Voices column [What lies beyond the Fields medal](https://www.science.org/doi/10.1126/science.aej6433) and related short post about the [Johns Hopkins origins of the Fields Medal](https://mathematics.jhu.edu/2026/07/26/hopkins-origins-of-the-fields-medal/).
+
+- A guest post on [Terry Tao's blog](https://terrytao.wordpress.com/) answering the question of [why I do mathematical research](https://terrytao.wordpress.com/2026/09/14/why-i-do-mathematical-research/).
+
+- An Expert Voices column [To defeat gerrymandering, we must go back to the drawing board](https://www.science.org/doi/10.1126/science.aeg4298) and related Q&amp;A for the Johns Hopkins University HUB on [The political calculus&mdash;and actual math&mdash;of gerrymandering](https://hub.jhu.edu/2026/05/07/emily-riehl-gerrymandering-supreme-court/).
+>>>>>>> bd84dda6586834c61eb8dbf6c16a25e94f8c5a98
 
 - Some thoughts on [In Math, Rigor Is Vital. But Are Digitized Proofs Taking It Too Far?](https://www.quantamagazine.org/in-math-rigor-is-vital-but-are-digitized-proofs-taking-it-too-far-20260325/) in a series of articles in Quanta on the evolving foundations of mathematics.
 
