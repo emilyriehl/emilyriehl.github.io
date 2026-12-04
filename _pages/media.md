@@ -21,6 +21,8 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 
 ## Video
 
+- A panel discussion [Organizing for abundance: how the mathematical community can adapt to the AI era](youtube.com/watch?v=I2wC-aUb858&sttick=0) organized by Alex Wright, moderated by Daniel Litt, with Mohammed Abouzaid and Benjamin Antieau.
+
 - A video podcast on [Higher Category Theory, Homotopy &amp; AI in Math](https://youtu.be/4MQbd5wTlI8) hosted by [aboutlogic](https://www.youtube.com/@aboutlogic).
 
 - A video [Mathematician explains infinity in 5 levels of difficulty](https://youtu.be/Vp570S6Plt8), produced as episode 22 of the [WIRED 5 levels series](https://www.wired.com/video/series/5-levels).
@@ -41,7 +43,6 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 
 ## Print
 
-
 - Some thoughts on [What is Lean? A guide to the software verifying AI maths breakthroughs](https://www.nature.com/articles/d41586-026-03876-5) in a new item published in Nature.
 
 - Some thoughts on [Inside the global effort to make sense of AI’s massive Riemann proof](https://www.science.org/content/article/inside-global-effort-make-sense-ai-s-massive-riemann-proof) in a new item published in Science.
@@ -53,7 +54,8 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 - A guest post on [Terry Tao's blog](https://terrytao.wordpress.com/) answering the question of [why I do mathematical research](https://terrytao.wordpress.com/2026/09/14/why-i-do-mathematical-research/).
 
 - An Expert Voices column [To defeat gerrymandering, we must go back to the drawing board](https://www.science.org/doi/10.1126/science.aeg4298) and related Q&amp;A for the Johns Hopkins University HUB on [The political calculus&mdash;and actual math&mdash;of gerrymandering](https://hub.jhu.edu/2026/05/07/emily-riehl-gerrymandering-supreme-court/).
->>>>>>> bd84dda6586834c61eb8dbf6c16a25e94f8c5a98
+
+  > > > > > > > bd84dda6586834c61eb8dbf6c16a25e94f8c5a98
 
 - Some thoughts on [In Math, Rigor Is Vital. But Are Digitized Proofs Taking It Too Far?](https://www.quantamagazine.org/in-math-rigor-is-vital-but-are-digitized-proofs-taking-it-too-far-20260325/) in a series of articles in Quanta on the evolving foundations of mathematics.
 
