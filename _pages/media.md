@@ -21,6 +21,14 @@ See in addition the lists of my [popular writing](https://emilyriehl.github.io/p
 
 ## Video
 
+- A video interview by Scientific American in the series [AI comes for math](https://www.scientificamerican.com/article/ai-comes-for-math/).
+
+- A brief appearance in a video produced by Quanta Magazine: [The year mathematics changed forever](https://youtu.be/PFJg8_-cTds?si=lwkEhbarxtJkJHHp).
+
+- Short answers to questions such as [&ldquo;is Navier-Stokes a turning point?&rdquo;](https://youtu.be/iYFtvTOH87k?si=4l1vlaI_WRg1240H) for the [HUMATH](https://www.youtube.com/@HUMATHLab) project.
+
+- An [extended interview](https://youtu.be/KpMlEow06ws?si=BwgY4wNwEkURoNGh) by [Silvia De Toffoli](https://www.silviadetoffoli.net/) for the [HUMATH](https://www.youtube.com/@HUMATHLab) project.
+
 - A panel discussion [Organizing for abundance: how the mathematical community can adapt to the AI era](youtube.com/watch?v=I2wC-aUb858&sttick=0) organized by Alex Wright, moderated by Daniel Litt, with Mohammed Abouzaid and Benjamin Antieau.
 
 - A video podcast on [Higher Category Theory, Homotopy &amp; AI in Math](https://youtu.be/4MQbd5wTlI8) hosted by [aboutlogic](https://www.youtube.com/@aboutlogic).
